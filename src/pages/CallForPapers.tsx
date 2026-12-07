@@ -118,7 +118,7 @@ const CallForPapers = () => {
             className="text-center"
           >
             <Button size="lg" variant="conference" asChild>
-              <a href="/STESI-Call_for_Paper.pdf" download="STESI-Call_for_Paper.pdf" className="inline-flex items-center">
+              <a href="/STESI_2027_Call_for_Papers_Poster.pdf" download="STESI_2027_Call_for_Papers_Poster.pdf" className="inline-flex items-center">
                 <Download className="h-5 w-5 mr-2" />
                 Download Call for Paper Flyer
               </a>
@@ -376,7 +376,7 @@ const CallForPapers = () => {
                   Submit your paper through our official submission system
                 </p>
                 <Button className="w-full" asChild>
-                  <a href="https://cmt3.research.microsoft.com/STESI2026" target="_blank" rel="noopener noreferrer" className="flex items-center justify-center">
+                  <a href="https://cmt3.research.microsoft.com/" target="_blank" rel="noopener noreferrer" className="flex items-center justify-center">
                     Submit Paper
                     <ExternalLink className="h-4 w-4 ml-2" />
                   </a>
@@ -394,7 +394,7 @@ const CallForPapers = () => {
             className="text-center space-y-4 sm:space-y-0 sm:space-x-4 sm:flex sm:justify-center"
           >
             <Button size="lg" variant="conference" className="w-full sm:w-auto" asChild>
-              <a href="https://cmt3.research.microsoft.com/STESI2026" target="_blank" rel="noopener noreferrer">
+              <a href="https://cmt3.research.microsoft.com/" target="_blank" rel="noopener noreferrer">
                 Submit Paper via CMT
                 <ExternalLink className="ml-2 h-5 w-5" />
               </a>
