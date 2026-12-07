@@ -11,12 +11,8 @@ const SponsorsBanner = () => {
       logo: '/IEEE_Delhi_Section_Logo.png',
     },
     {
-      name: 'IEEE Power & Energy Society',
-      logo: '/IEEE-PES-Logo.png',
-    },
-    {
-      name: 'ANRF',
-      logo: '/ANRF-logo.png',
+      name: 'IEEE Smart Cities Community',
+      logo: '/logo_IEEE-Smart-Cities.webp',
     },
   ];
 
