@@ -14,6 +14,10 @@ const SponsorsBanner = () => {
       name: 'IEEE Smart Cities Community',
       logo: '/logo_IEEE-Smart-Cities.webp',
     },
+    {
+      name: 'IEEE Industrial Electronics Society',
+      logo: '/ies-75th.png',
+    },
   ];
 
   return (
