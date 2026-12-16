@@ -15,7 +15,8 @@ import {
   Mail,
   Info,
   ExternalLink,
-  Clock
+  Clock,
+  BadgePercent
 } from 'lucide-react';
 
 const Registration = () => {
@@ -113,6 +114,50 @@ const Registration = () => {
             </p>
           </motion.div>
 
+          {/* Highlighted IEEE IES Member Discount Callout */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6 }}
+            viewport={{ once: true }}
+            className="max-w-4xl mx-auto mb-8"
+          >
+            <Card className="relative overflow-hidden rounded-xl border-2 border-emerald-500/50 dark:border-emerald-400/40 bg-gradient-to-r from-emerald-50 via-teal-50/80 to-emerald-50 dark:from-emerald-950/50 dark:via-teal-950/40 dark:to-emerald-950/50 shadow-card">
+              <div
+                aria-hidden="true"
+                className="absolute inset-y-0 left-0 w-1.5 bg-gradient-to-b from-emerald-500 to-teal-600"
+              />
+              <CardContent className="p-5 sm:p-6 pl-6 sm:pl-7">
+                <div className="flex flex-col sm:flex-row items-center gap-4 sm:gap-6 text-center sm:text-left">
+                  <div className="shrink-0 rounded-lg bg-white p-2.5 border border-emerald-200/80 shadow-sm">
+                    <img
+                      src="/ies-75th.png"
+                      alt="IEEE Industrial Electronics Society"
+                      className="h-14 w-auto object-contain"
+                    />
+                  </div>
+                  <div className="flex-1 space-y-2">
+                    <div className="flex flex-wrap items-center justify-center sm:justify-start gap-2">
+                      <Badge className="bg-emerald-600 hover:bg-emerald-600 text-white border-0 gap-1.5 px-3 py-1 text-xs font-semibold tracking-wide uppercase">
+                        <BadgePercent className="size-4" strokeWidth={2} />
+                        <span>Additional 5% Discount</span>
+                      </Badge>
+                      <Badge
+                        variant="outline"
+                        className="border-emerald-600/40 dark:border-emerald-400/40 text-emerald-800 dark:text-emerald-200 bg-white/80 dark:bg-emerald-950/60 text-xs font-semibold"
+                      >
+                        IEEE IES Member Benefit
+                      </Badge>
+                    </div>
+                    <p className="text-base sm:text-lg font-semibold text-foreground leading-snug">
+                      All active IEEE Industrial Electronics Society (IES) members are entitled to a guaranteed additional 5% discount on registration fees.
+                    </p>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+          </motion.div>
+
           {/* Pricing Table */}
           <div className="overflow-x-auto bg-card rounded-xl shadow-card border border-border/70 max-w-4xl mx-auto">
             <Table>
@@ -122,7 +167,10 @@ const Registration = () => {
                     Category
                   </TableHead>
                   <TableHead className="text-center font-bold text-primary-foreground text-sm sm:text-base py-4 px-6 border-r border-white/20">
-                    IEEE Member
+                    <div>IEEE Member</div>
+                    <div className="text-[11px] font-medium text-primary-foreground/85 mt-0.5">
+                      (Additional 5% off for IES Members)
+                    </div>
                   </TableHead>
                   <TableHead className="text-center font-bold text-primary-foreground text-sm sm:text-base py-4 px-6">
                     Non-IEEE Member
@@ -215,6 +263,10 @@ const Registration = () => {
                   <li className="flex items-start gap-2">
                     <span className="font-bold text-primary">•</span>
                     <span><strong>Maximum Paper Limit:</strong> Each author may submit a maximum of two papers, irrespective of their authorship position (first author, co-author, or corresponding author).</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="font-bold text-primary">•</span>
+                    <span><strong>IEEE IES Member Discount:</strong> All active IEEE Industrial Electronics Society (IES) members are entitled to a guaranteed additional 5% discount on registration fees.</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="font-bold text-primary">•</span>
