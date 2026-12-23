@@ -41,7 +41,9 @@ const AdvisoryCommittees = () => {
     { name: "Dr. Sanjoy Parida", title: "IIT Patna" },
     { name: "Prof. Rajesh Kumar", title: "MNIT Jaipur" },
     { name: "Prof. Nikhil Gupta", title: "MNIT Jaipur" },
-    { name: "Prof. Rajeeb Dey", title: "NIT Silchar" }
+    { name: "Prof. Rajeeb Dey", title: "NIT Silchar" },
+    { name: "Dr. Chandan Kumar", title: "IIT Guwahati" },
+    { name: "Prof. Georges Zissis", title: "Université de Toulouse" }
   ];
 
   return (

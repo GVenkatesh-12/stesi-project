@@ -13,7 +13,7 @@ const TechnicalProgramCommittee = () => {
     { name: "Dr. Sourav Basak", affiliation: "SR University" },
     { name: "Dr. Satyendra Pratap Singh", affiliation: "Poornima University" },
     { name: "Dr. Om Hari Gupta", affiliation: "NIT Jamshedpur" },
-    { name: "Dr. Satyabrata Roy", affiliation: "Manipal University Jaipur" },
+    { name: "Dr. Asha Rani M. A", affiliation: "NIT Silchar" },
     { name: "Dr. Ashvinee Deo Meshram", affiliation: "Manipal University Jaipur" },
     { name: "Dr. Anuradha Tomar", affiliation: "Delhi University" }
   ];
